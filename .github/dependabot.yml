@@ -1,0 +1,231 @@
+version: 2
+updates:
+  - package-ecosystem: 'npm'
+    directory: '/bi-directional-property-refresh/src/app/app.functions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/bi-directional-property-refresh/src/app/extensions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/charts-example/private'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/charts-example/private/app/extensions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/charts-example/public'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/charts-example/public/src/app/extensions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/crm-data-components/src/app/app.functions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/crm-data-components/src/app/extensions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/custom-logger-example/src/app/app.functions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/custom-logger-example/src/app/extensions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/deals-summary/src/app/app.functions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/deals-summary/src/app/extensions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/design-patterns/src/app/extensions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/display-iframe-modal/src/app/extensions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/duplicate-contact/src/app/app.functions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/duplicate-contact/src/app/extensions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/flex-and-box/src/app/extensions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/generate-quotes/src/app/app.functions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/generate-quotes/src/app/extensions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/mapbox-api/src/app/app.functions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/mapbox-api/src/app/extensions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/multi-step-flow/private/src/app/app.functions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/multi-step-flow/private/src/app/extensions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/multi-step-flow/public/src/app/extensions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'npm'
+    directory: '/overlay-example/src/app/extensions'
+    schedule:
+      interval: 'weekly'
+    target-branch: 'main'
+    labels:
+      - 'dependencies'
+      - 'npm'
+    open-pull-requests-limit: 0
+  - package-ecosystem: 'github-actions'
+    directory: '/'
+    schedule:
+      interval: 'weekly'
